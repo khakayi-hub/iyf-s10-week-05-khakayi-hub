@@ -1,0 +1,20 @@
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* delete button appears on hover */
+.delete {
+    display: none;
+}
+
+.todo-item:hover .delete {
+    display: inline;
+}
